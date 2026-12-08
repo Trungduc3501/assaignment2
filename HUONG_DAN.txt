@@ -1,0 +1,29 @@
+BAI THI THU 1 - QUAN LY SINH VIEN
+
+1. Giai nen thu muc StudentManagement.
+2. Mo terminal tai thu muc StudentManagement.
+3. Cai thu vien neu may chua co:
+   npm install
+4. Terminal thu nhat chay JSON Server:
+   npm run server
+   API: http://localhost:3000/students
+5. Terminal thu hai chay Vue:
+   npm run dev
+6. Mo dia chi Vite hien thi trong terminal (thuong la http://localhost:5173).
+
+DUONG DAN:
+- /students                 Danh sach sinh vien
+- /students/create          Them sinh vien
+- /students/:id             Chi tiet sinh vien
+- /students/:id/edit        Chinh sua sinh vien
+
+API:
+- GET     http://localhost:3000/students
+- GET     http://localhost:3000/students/:id
+- POST    http://localhost:3000/students
+- PUT     http://localhost:3000/students/:id
+- DELETE  http://localhost:3000/students/:id
+
+Luu y:
+- De co dong mo ta API PATCH nhung yeu cau cap nhat cu the ghi PUT. Bai nay dung PUT.
+- Neu muon dung PATCH, doi axios.put thanh axios.patch trong StudentEdit.vue.

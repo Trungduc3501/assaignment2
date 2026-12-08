@@ -1,0 +1,25 @@
+{
+  "students": [
+    {
+      "id": "sv001",
+      "name": "Nguyễn Văn An",
+      "age": 20,
+      "email": "an.nguyen@example.com",
+      "image": "https://randomuser.me/api/portraits/men/32.jpg"
+    },
+    {
+      "id": "sv002",
+      "name": "Trần Thị Bình",
+      "age": 21,
+      "email": "binh.tran@example.com",
+      "image": "https://randomuser.me/api/portraits/women/44.jpg"
+    },
+    {
+      "id": "sv003",
+      "name": "Lê Minh Cường",
+      "age": 19,
+      "email": "cuong.le@example.com",
+      "image": "https://randomuser.me/api/portraits/men/75.jpg"
+    }
+  ]
+}
